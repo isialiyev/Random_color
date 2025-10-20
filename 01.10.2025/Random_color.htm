@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            /* background-color: rgb(0, 0, 255); */
+        }
+    </style>
+</head>
+
+<body>
+
+    <button onclick="deysdir()">deyisdir</button>
+
+    <script>
+        const body = document.querySelector('body');
+
+        const deysdir = () => {
+            body.style.backgroundColor = `rgb(${getRndInteger(0, 255)}, ${getRndInteger(0, 255)}, ${getRndInteger(0, 255)})`
+        }
+        function getRndInteger(min, max) {
+         return Math.floor(Math.random() * (max - min)) + min;
+        
+        }
+
+    </script>
+</body>
+
+</html>
